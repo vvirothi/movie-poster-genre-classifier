@@ -1,0 +1,7 @@
+streamlit>=1.22
+tensorflow>=2.19.0
+tqdm
+huggingface_hub
+Pillow
+numpy
+requests
